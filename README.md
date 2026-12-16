@@ -4,7 +4,7 @@ I'm a Data Professional...
 
 # Hi, I'm Naresh! 👋
 
-Data Engineer with 5+ years of experience across financial services, marketing, and real estate — building scalable data pipelines, predictive models, and executive dashboards that drive measurable business outcomes.
+Data Engineer having experience across financial services and Insurance — building scalable data pipelines, predictive models, and executive dashboards that drive measurable business outcomes.
  
 Experienced in designing end-to-end ETL pipelines using Snowflake, Databricks, Azure, AWS, Airflow, Kafka with hands-on expertise in Python (PySpark, Pandas, scikit-learn), SQL, and cloud-native architectures.
  
