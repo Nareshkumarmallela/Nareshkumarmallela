@@ -4,8 +4,6 @@
 
 I build production data platforms and the retrieval systems layered on top of them — on AWS and Azure, batch and streaming. My work runs from Glue and PySpark ingestion across a dozen source feeds, to Snowflake dimensional models transformed with dbt, to the chunking and embedding workflows behind an internal knowledge assistant.
 
-📧 nareshkumarmallela376@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/nareshk46/)
-
 ---
 
 ## Featured Work
