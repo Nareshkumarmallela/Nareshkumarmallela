@@ -36,8 +36,3 @@ I build production data platforms and the retrieval systems layered on top of th
 - **Google Advanced Data Analytics Certificate**
 
 ---
-
-## Education
-
-- **M.S. Computer Science** — University of New Haven · GPA 3.73/4.0
-- **B.Com Finance** — Osmania University · GPA 8.54/10
