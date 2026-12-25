@@ -10,6 +10,7 @@ I build production data platforms and the retrieval systems layered on top of th
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Local RAG over India's Outcome Budget](https://github.com/Nareshkumarmallela/Local-RAG-over-india-s-Outcome-Budget-2023-24) | Fully local Q&A over a 280-page government budget PDF — page-cited answers, refuses out-of-scope questions (5 / 5), with an evaluation harness for retrieval and answer quality | Llama 3.1, Ollama, LangChain, ChromaDB, Streamlit |
 | [Brain Tumor Detection](https://github.com/Nareshkumarmallela/Brain-Tumor-Prediction-Model) | Classifies brain MRI scans as tumor / no tumor — 90% validation accuracy and 91% tumor recall from only 253 images, via transfer learning | TensorFlow, Keras, MobileNetV2 |
 | [Walmart Lakehouse Pipeline](https://github.com/Nareshkumarmallela/Walmart_Data_Engineering_Project) | End-to-end ELT: CDC ingestion into a medallion architecture, with dbt snapshots and data-quality tests orchestrated by Airflow | Databricks, dbt, Airflow, PostgreSQL, Docker |
 | [HR Attrition Prediction](https://github.com/Nareshkumarmallela/HR-Employee-Attrition-Prediction-Project) | Predicts voluntary departures and surfaces the drivers behind them, with retention recommendations for HR | Python, scikit-learn, XGBoost |
